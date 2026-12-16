@@ -2,7 +2,7 @@
 
 I'm a third-year Computer Science student at the **Faculty of Sciences of Sfax, University of Sfax**. I'm looking for an **AI development internship** where I can build and evaluate prediction or recommendation systems.
 
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/med-aziz-ben-slimen-923885324/)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/med-aziz-ben-slimen/)
 
 ## Selected projects
 
